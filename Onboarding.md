@@ -1,4 +1,4 @@
-ANI UP!
+#### NOTE: this info is now outdated. Please check the [README](../../blob/master/README.md) for the latest updates.
 
 ## Dependencies
 
