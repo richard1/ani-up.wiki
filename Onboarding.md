@@ -1,4 +1,4 @@
-#### NOTE: this info is now outdated. Please check the [README](../../blob/master/README.md) for the latest updates.
+#### NOTE: this info is now outdated. Please check the [README](../blob/master/README.md) for the latest updates.
 
 ## Dependencies
 
