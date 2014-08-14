@@ -100,11 +100,35 @@ Updates the user's Hummingbird list.  Requires the authentication token `token` 
 #### <a name="parser-clean">cleanFilename(name)</a>
 Cleans the file name `name`.  In a nutshell, it leaves behind only the anime title and the episode number (as the last number).  The cleaned file name is returned.
 
+```JavaScript
+cleanedFilename('[UTW-Mazui]_Toaru_Majutsu_no_Index_II_-_23v3_[720p][0A6309A4].mkv');
+
+>> 'Toaru Majutsu no Index II 23'
+```
+
 #### <a name="parser-ep">getEpisodeNumber(name)</a>
 For use in conjunction with [cleanFilename()](#parser-clean).  Pass the cleaned name in as `name`, and this function will return the episode number.
+
+```JavaScript
+getEpisodeNumber('Toaru Majutsu no Index II 23');
+
+>> 23
+```
 
 #### <a name="parser-title">getTitle(name)</a>
 For use in conjunction with [cleanFilename()](#parser-clean).  Pass the cleaned name in as `name`, and this function will return the show title.
 
+```JavaScript
+getTitle('Toaru Majutsu no Index II 23');
+
+>> 'Toaru Majutsu no Index II'
+```
+
 #### <a name="parser-querify">querify(name)</a>
 Turns a string `name` into a query string by replacing whitespace with pluses '+'.  This function probably needs more work to escape non-URL safe characters.
+
+```JavaScript
+querify('Toaru Majutsu no Index II');
+
+>> 'Toaru+Majutsu+no+Index+II'
+```
