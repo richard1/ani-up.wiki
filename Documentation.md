@@ -1,7 +1,7 @@
 Most of the functions are self-explanatory, but here's a detailed overview.
 
 # Table of Contents
-* [mal.](#mal)
+* [mal](#mal)
  * [search](#mal-search)
  * [verify](#mal-verify)
  * [update](#mal-update)
@@ -10,7 +10,11 @@ Most of the functions are self-explanatory, but here's a detailed overview.
  * [searchTopResult](#hb-searchTop)
  * [authenticate](#hb-auth)
  * [update](#hb-update)
-
+* [parser](#parser)
+ * [cleanFilename](#parser-clean)
+ * [getEpisodeNumber](#parser-ep)
+ * [getTitle](#parser-title)
+ * [querify](#parser-querify)
 
 ***
 
@@ -88,3 +92,19 @@ Updates the user's Hummingbird list.  Requires the authentication token `token` 
   } 
 }
 ```
+
+***
+
+# <a name="parser">parser</a>
+
+#### <a name="parser-clean">cleanFilename(name)</a>
+Cleans the file name `name`.  In a nutshell, it leaves behind only the anime title and the episode number (as the last number).  The cleaned file name is returned.
+
+#### <a name="parser-ep">getEpisodeNumber(name)</a>
+For use in conjunction with [cleanFilename()](#parser-clean).  Pass the cleaned name in as `name`, and this function will return the episode number.
+
+#### <a name="parser-title">getTitle(name)</a>
+For use in conjunction with [cleanFilename()](#parser-clean).  Pass the cleaned name in as `name`, and this function will return the show title.
+
+#### <a name="parser-querify">querify(name)</a>
+Turns a string `name` into a query string by replacing whitespace with pluses '+'.  This function probably needs more work to escape non-URL safe characters.
