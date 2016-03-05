@@ -16,4 +16,4 @@ These are amazing. Why can't MAL be this amazing?
 * I won't link to v2 here yet since it's incomplete, but feel free to [browse yourself.](https://github.com/hummingbird-me/hummingbird/wiki)
 
 ## AniList
-* [Still no API yet](http://anilist.co/forum_post?id=1610)
+* [API Documentation (TODO)](https://anilist-api.readthedocs.org/en/latest/index.html)
